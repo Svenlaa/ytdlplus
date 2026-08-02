@@ -1,0 +1,31 @@
+{
+  "name": "ytdlplus",
+  "version": "0.2.0",
+  "description": "A Linux CLI for downloading high-quality audio with embedded metadata using yt-dlp",
+  "type": "module",
+  "bin": {
+    "ytdlplus": "./bin/ytdlplus.js"
+  },
+  "scripts": {
+    "start": "node ./bin/ytdlplus.js",
+    "test": "node --test",
+    "check": "node --check ./bin/ytdlplus.js && node --check ./src/cli.js && node --check ./src/downloader.js && node --check ./src/input.js && node --check ./src/organizer.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "linux"
+  ],
+  "packageManager": "pnpm@11.1.1",
+  "license": "EUPL-1.2",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "ytdlplus": "link:"
+  }
+}
